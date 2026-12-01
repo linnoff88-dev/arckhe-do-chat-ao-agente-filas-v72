@@ -1,12 +1,12 @@
 {
   "id": "do-chat-ao-agente-filas-v72",
   "lang": "pt-BR",
-  "url": "https://linnoff88-dev.github.io/
+  "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-filas-v72/
   "nome": "Filas: dez tarefas e vá dormir",
   "sub": "Do chat ao agente · degrau 3",
   "volta": {
     "t": "Visêo geral: Do chat ao agente",
-    "href": "https://linnoff88-dev.github.io/
+    "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-filas-v72/
   },
   "lado_card": {
     "rot": "Prática deste degrau",
@@ -15,7 +15,7 @@
     "link": "Exercícios da sequência 3",
     "href": "https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/03-filas.md", "href_en": "https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/en/03-filas.md", "href_es": "https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/es/03-filas.md"
   },
-  "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · degrau 3 da formaçêo <a href=\"https://linnoff88-dev.github.io/ chat ao agente</a> · <a href=\"https://linnoff88-dev.github.io/ do ARCKHÉccbot</a> · <a href=\"https://eventos.ARCKHÉ.pro/do-chat-ao-agente/\">eventos.ARCKHÉ.pro/do-chat-ao-agente</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/cursos/326-do-chat-ao-agente-degrau-3-filas-dez-tarefas-e-va-dormir-ARCKHÉccbot/\">Ficha completa deste curso no ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/aprender-inteligencia-artificial/\">Guia: como aprender inteligência artificial</a>",
+  "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · degrau 3 da formaçêo <a href=\"https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-filas-v72/ chat ao agente</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-filas-v72/ do ARCKHÉccbot</a> · <a href=\"https://eventos.ARCKHÉ.pro/do-chat-ao-agente/\">eventos.ARCKHÉ.pro/do-chat-ao-agente</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/cursos/326-do-chat-ao-agente-degrau-3-filas-dez-tarefas-e-va-dormir-ARCKHÉccbot/\">Ficha completa deste curso no ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/aprender-inteligencia-artificial/\">Guia: como aprender inteligência artificial</a>",
   "videos": {
     "jornada-ia": {
       "titulo": "Do chat ao agente: a visêo geral",
@@ -23,7 +23,7 @@
       "mp4": "https://github.com/linnoff88-dev/jornada-agentes/releases/download/video-v2.0.0/jornada-jornada-ia-16x9.mp4",
       "vtt": "assets/vtt/jornada-ia.vtt",
       "poster": "assets/img/jornada-ia.jpg",
-      "pagina": "https://linnoff88-dev.github.io/ "idiomas": {"en": {"vtt": "assets/vtt/jornada-ia-en.vtt", "pagina": "https://linnoff88-dev.github.io/ "es": {"vtt": "assets/vtt/jornada-ia-es.vtt", "pagina": "https://linnoff88-dev.github.io/
+      "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-filas-v72/ "idiomas": {"en": {"vtt": "assets/vtt/jornada-ia-en.vtt", "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-filas-v72/ "es": {"vtt": "assets/vtt/jornada-ia-es.vtt", "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-filas-v72/
     },
     "seq3-filas": {
       "titulo": "Dez tarefas e vá dormir",
@@ -31,7 +31,7 @@
       "mp4": "https://github.com/linnoff88-dev/jornada-agentes/releases/download/video-v2.0.0/jornada-seq3-filas-16x9.mp4",
       "vtt": "assets/vtt/seq3-filas.vtt",
       "poster": "assets/img/seq3-filas.jpg",
-      "pagina": "https://linnoff88-dev.github.io/ "idiomas": {"en": {"vtt": "assets/vtt/seq3-filas-en.vtt", "pagina": "https://linnoff88-dev.github.io/ "es": {"vtt": "assets/vtt/seq3-filas-es.vtt", "pagina": "https://linnoff88-dev.github.io/
+      "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-filas-v72/ "idiomas": {"en": {"vtt": "assets/vtt/seq3-filas-en.vtt", "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-filas-v72/ "es": {"vtt": "assets/vtt/seq3-filas-es.vtt", "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-filas-v72/
     }
   },
   "inicio": {
@@ -41,7 +41,7 @@
     "cta": "Começar pela aula 1",
     "cta2": {
       "t": "Voltar à visêo geral da formaçêo",
-      "href": "https://linnoff88-dev.github.io/
+      "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-filas-v72/
     },
     "capa_alt": "Escritório à noite com notebook mostrando uma lista de tarefas concluídas e o celular ao lado.",
     "numeros": [

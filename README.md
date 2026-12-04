@@ -2,7 +2,7 @@
 
 # Filas: dez tarefas e vá dormir — curso (ARCKHÉ AI Learning v7.2)
 
-Curso completo do **degrau 3** da formação [Do chat ao agente](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-filas-v72/do-chat-ao-agente-v72/): mandar várias tarefas para uma fila durável, sair de perto e encontrar o trabalho feito, com portão onde precisa de você. A ferramenta é o [arckheccbot](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-filas-v72/guia/) (gateway do Telegram + fila durável).
+Curso completo do **degrau 3** da formação [Do chat ao agente](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-filas-v72/): mandar várias tarefas para uma fila durável, sair de perto e encontrar o trabalho feito, com portão onde precisa de você. A ferramenta é o [arckheccbot](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-filas-v72/) (gateway do Telegram + fila durável).
 
 **Abrir o curso:** https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-filas-v72/
 
@@ -42,12 +42,12 @@ python3 validar.py --lang en && python3 validar.py --lang es
 
 HTML estático, sem build e sem backend. O progresso fica só no navegador de quem estuda.
 
-Vídeos da série *Do chat ao agente* ([jornada-agentes](https://github.com/linnoff88-dev/jornada-agentes), release `video-v2.0.0`). Exercícios originais em [`exercicios/03-filas.md`](https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/03-filas.md).
+Vídeos da série *Do chat ao agente* ([jornada-agentes](https://github.com/linnoff88-dev/arckhe-jornada-agentes), release `video-v2.0.0`). Exercícios originais em [`exercicios/03-filas.md`](https://github.com/linnoff88-dev/arckhe-jornada-agentes/blob/main/exercicios/03-filas.md).
 
 Conteúdo aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-filas-v72)
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-filas-v72/cursos/326-do-chat-ao-agente-degrau-3-filas-dez-tarefas-e-va-dormir-arckheccbot/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-filas-v72/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-filas-v72/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-filas-v72/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-filas-v72/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-filas-v72/)

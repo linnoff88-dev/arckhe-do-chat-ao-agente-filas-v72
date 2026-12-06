@@ -44,7 +44,7 @@ HTML estático, sem build e sem backend. O progresso fica só no navegador de qu
 
 Vídeos da série *Do chat ao agente* ([jornada-agentes](https://github.com/linnoff88-dev/arckhe-jornada-agentes), release `video-v2.0.0`). Exercícios originais em [`exercicios/03-filas.md`](https://github.com/linnoff88-dev/arckhe-jornada-agentes/blob/main/exercicios/03-filas.md).
 
-Conteúdo aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-filas-v72)
+Conteúdo aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-filas-v72/)
 
 ## Mais no ARCKHÉ AI
 

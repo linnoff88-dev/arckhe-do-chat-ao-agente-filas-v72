@@ -168,7 +168,7 @@
         {
           "rot": "Terminal · clonar, instalar, testar",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos\ngit clone https://github.com/linnoff88-dev/ARCKHÉccbot.git\ngit clone https://github.com/linnoff88-dev/promoavatar.git\ngit clone https://github.com/linnoff88-dev/promoavatar3.git\ncd ARCKHÉccbot\n./scripts/instalar.sh --checar   # só diz o que falta, não muda nada\nnpm ci\nnpm test\nnpm run build"
+          "conteudo": "cd ~/projetos\ngit clone https://github.com/linnoff88-dev/arckhe-do-chat-ao-agente-filas-v72/ clone https://github.com/linnoff88-dev/promoavatar.git\ngit clone https://github.com/linnoff88-dev/promoavatar3.git\ncd ARCKHÉccbot\n./scripts/instalar.sh --checar   # só diz o que falta, não muda nada\nnpm ci\nnpm test\nnpm run build"
         },
         {
           "rot": "Terminal · .env e primeira subida",
@@ -212,7 +212,7 @@
           "pronto": "/ping responde no seu Telegram e /fila mostra as filas vazias."
         }
       ],
-      "fonte": "Passo a passo completo, com VPS e usuário dedicado: <a href=\"https://github.com/linnoff88-dev/ARCKHÉccbot#instala%C3%A7%C3%A3o-passo-a-passo\" target=\"_blank\" rel=\"noopener\">README do ARCKHÉccbot</a>."
+      "fonte": "Passo a passo completo, com VPS e usuário dedicado: <a href=\"https://github.com/linnoff88-dev/arckhe-do-chat-ao-agente-filas-v72/" target=\"_blank\" rel=\"noopener\">README do ARCKHÉccbot</a>."
     },
     {
       "tipo": "quiz",
@@ -269,7 +269,7 @@
         },
         {
           "t": "Repositório ARCKHÉccbot",
-          "href": "https://github.com/linnoff88-dev/ARCKHÉccbot",
+          "href": "https://github.com/linnoff88-dev/arckhe-do-chat-ao-agente-filas-v72/",
           "icone": "git"
         }
       ]
